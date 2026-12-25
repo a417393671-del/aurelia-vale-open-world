@@ -1,7 +1,23 @@
+# aurelia-vale-open-world
+
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/a417393671-del/aurelia-vale-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/a417393671-del/aurelia-vale-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+Aurelia Vale is a complete open-world adventure in one self-contained HTML file: a 6400×6400 procedural valley with four biomes, a living village, quests, combat, gathering, crafting and a day/night cycle.
+
+## Run it
+
+```sh
+open game/index.html   # or: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+---
+
 # Aurelia Vale — An Open World Adventure
 
 A polished, playable open-world browser game in a **single self-contained HTML file**.
-No build step, no external assets, no CDN — just open `index.html` in any modern browser
+No build step, no external assets, no CDN — just open `game/index.html` in any modern browser
 (double-click it, or serve the folder with any static file server) and play, even offline.
 
 ## The world
@@ -65,3 +81,7 @@ and nearby enemies.
 - Two moonherbs brew a potion; 5 wood + 3 stone upgrades your sword.
 - The shrine crystals (blue diamonds on the minimap) sit at the world's far corners —
   pack potions before the trek.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=n2ey1qjh&utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000) · AI agents build software for cash rewards</sub>
